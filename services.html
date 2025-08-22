@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SDGs in the Classroom - Services</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+#services {
+  background-color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #1a73e8;
+}
+
+/* Service Cards */
+.service-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background-color: #e8f0fe;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 10px;
+  width: 30%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Animations */
+.service-card {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+
+.service-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.service-card:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #1a73e8;
+  color: #fff;
+  padding: 10px 0;
+  text-align: center;
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+}
+
+  </style>
+</head>
+<body>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="service-card">
+        <div class="icon">🌍</div>
+        <h3>SDG Awareness Programs</h3>
+        <p>Engage students in SDG projects and raise awareness about global issues through interactive programs.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">📚</div>
+        <h3>Curriculum Integration</h3>
+        <p>Incorporate SDG themes into existing subjects to promote sustainability and social responsibility in learning.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🌱</div>
+        <h3>Environmental Initiatives</h3>
+        <p>Encourage schools to adopt green practices such as recycling, energy conservation, and community gardening.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 SDGs in the Classroom. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

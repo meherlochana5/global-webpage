@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG Trivia Quiz</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        #quiz-container {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+            width: 400px;
+            text-align: center;
+            animation: fadeIn 1s;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        .question {
+            font-size: 20px;
+            margin: 20px 0;
+        }
+        .options {
+            margin: 10px 0;
+        }
+        button {
+            background-color: #4caf50;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        button:hover {
+            background-color: #45a049;
+            transform: scale(1.1);
+        }
+        .result {
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        #progress {
+            margin: 10px 0;
+            height: 5px;
+            background-color: #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        #progress-bar {
+            height: 100%;
+            background-color: #4caf50;
+            width: 0;
+            transition: width 0.5s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div id="quiz-container">
+    <h1>SDG Trivia Quiz</h1>
+    <div id="progress"><div id="progress-bar"></div></div>
+    <div class="question" id="question"></div>
+    <div class="options" id="options"></div>
+    <button id="next" style="display:none;">Next</button>
+    <div class="result" id="result"></div>
+</div>
+
+<script>
+    const questions = [
+        {
+            question: "What is a major cause of Climate Change?",
+            options: ["Deforestation", "Planting Trees", "Conserving Water"],
+            answer: "Deforestation",
+            message: "You are one step forward to save this planet!"
+        },
+        {
+            question: "What is a significant consequence of Resource Scarcity?",
+            options: ["Increased Prices", "More Resources", "Less Pollution"],
+            answer: "Increased Prices",
+            message: "Make an effort to conserve resources!"
+        },
+        
+        
+        {
+            question: "What is an ethical concern regarding Artificial Intelligence?",
+            options: ["Job Creation", "Ethics", "Cybersecurity"],
+            answer: "Ethics",
+            message: "You are one step forward to save this planet!"
+        },
+        {
+            question: "What does Social Inequality refer to?",
+            options: ["Equal Opportunity for All", "Disparities in Wealth", "Universal Health Care"],
+            answer: "Disparities in Wealth",
+            message: "Make an effort to promote equality!"
+        },
+        
+        
+       
+        {
+            question: "What does the Global Energy Transition aim to achieve?",
+            options: ["Fossil Fuel Dependence", "Sustainable Energy Sources", "Higher Emissions"],
+            answer: "Sustainable Energy Sources",
+            message: "You are one step forward to save this planet!"
+        },
+       
+    ];
+
+    let currentQuestion = 0;
+    let score = 0;
+
+    function loadQuestion() {
+        document.getElementById("result").innerText = '';
+        document.getElementById("next").style.display = 'none';
+        
+        const questionData = questions[currentQuestion];
+        document.getElementById("question").innerText = `Question ${currentQuestion + 1}: ${questionData.question}`;
+
+        const optionsContainer = document.getElementById("options");
+        optionsContainer.innerHTML = '';
+        questionData.options.forEach(option => {
+            const button = document.createElement("button");
+            button.innerText = option;
+            button.onclick = () => selectOption(option);
+            optionsContainer.appendChild(button);
+        });
+
+        // Update Progress Bar
+        const progressPercentage = ((currentQuestion + 1) / questions.length) * 100;
+        document.getElementById("progress-bar").style.width = progressPercentage + '%';
+    }
+
+    function selectOption(selected) {
+        const questionData = questions[currentQuestion];
+        if (selected === questionData.answer) {
+            score++;
+            document.getElementById("result").innerText = "Correct! " + questionData.message;
+        } else {
+            document.getElementById("result").innerText = "Wrong! The correct answer is: " + questionData.answer + ". " + "Make an effort to learn more about this topic!";
+        }
+        document.getElementById("next").style.display = 'block';
+    }
+
+    document.getElementById("next").onclick = () => {
+        currentQuestion++;
+        if (currentQuestion < questions.length) {
+            loadQuestion();
+        } else {
+            showResults();
+        }
+    };
+
+    function showResults() {
+        const resultContainer = document.getElementById("quiz-container");
+        resultContainer.innerHTML = `<h2>Your Score: ${score} out of ${questions.length}</h2>`;
+    }
+
+    loadQuestion(); // Load the first question
+</script>
+
+</body>
+</html>

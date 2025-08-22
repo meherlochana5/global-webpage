@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #4b4848;
+            color: #fff;
+        }
+
+        .sidebar {
+            width: 300px;
+            height: 100vh;
+            background-color: #f3f3f3;
+            overflow-y: auto;
+            padding: 1rem;
+            box-shadow: 2px 0 5px rgba(105, 102, 102, 0.5);
+        }
+
+        .sidebar .section {
+            margin-bottom: 2rem;
+        }
+
+        .sidebar .section .title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            color: #3d3b3b;
+        }
+
+        .sidebar .section .title i {
+            margin-right: 0.5rem;
+        }
+
+        .sidebar .section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar .section ul li {
+            margin-bottom: 1rem;
+        }
+
+        .sidebar .section ul li a {
+            text-decoration: none;
+            color: #333;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            line-height: 1.5;
+            padding: 0.5rem;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .sidebar .section ul li a:hover {
+            background-color: rgb(118, 118, 118);
+            color: white;
+            border-radius: 5px;
+        }
+
+        .divider {
+            border-top: 1px solid #ccc;
+            margin: 1.5rem 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="section">
+            <div class="title">
+                <i class="fas fa-user-circle"></i>
+                Hello, Users
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="title">Video Reference</div>
+            <ul>
+                <li><a href="https://youtu.be/tMwFNMfjFuU?si=WqnfRXKanSPM3wF_">Climate Change</a></li>
+                <li><a href="https://youtu.be/T15u9ZiPwvU?si=dMpaQa5mYlD2k1k-">Global Poverty</a></li>
+                <li><a href="https://youtu.be/FdMiVnA6Az0?si=mEjIJ2LCgB1gHctF">Global Energy Transition</a></li>
+                <li><a href="https://youtu.be/JYxspCbwZVs?si=mahJ9AHs7f8GsVC3">Inequality</a></li>
+                <li><a href="https://youtu.be/9mGWl7rwuGM?si=XBpdxQRp8RzXdsKd">Resource Scarcity</a></li>
+                <li><a href="https://youtu.be/P-I4jZEdlEM?si=XcIFk73N_xm_nZ08">Biodiversity Loss</a></li>
+                <li><a href="https://youtu.be/fgcFKes2PMw?si=qrB08Mj9T92wYQlj">Global Health Pandemics</a></li>
+                <li><a href="https://youtu.be/awhqnSskWjU?si=wP_81SrwDpTRw8pX">CyberSecurity Threats</a></li>
+                <li><a href=" https://youtu.be/x4r0S5qoIXc?si=MeQv-XQcrS7J1nQr">Aging Population</a></li>
+                <li><a href="https://youtu.be/DY1j2drdl1w?si=vGC3zxgn3qkF5J7n">Automation Jobless</a></li>
+                <li><a href="https://youtu.be/lsT246IrNxg?si=A66ets9tfdZeFcf4">Food Security</a></li>
+                <li><a href="https://youtu.be/JGCUy8w4Ars?si=9pDzY_HhzmOvxK7T">Mental Health Crisis</a></li>
+                <li><a href="https://youtu.be/cd4CJOIaJ3o?si=9hB1k4wR15EAs6Kc">Space Exploration And Militarization</a></li>
+                <li><a href="https://youtu.be/0Ec4AxXo3-M?si=-6N94zFNJFtPqy2Y">Geopolitical Tensions</a></li>
+                <li><a href="https://youtu.be/6fwhbzcUM38?si=5as1w7XrVabiOWIt">AI Ethics</a></li>
+                <li><a href="https://youtu.be/EkOD_FOLZM0?si=Pob-8ysGGdOTuJV5">Political Instability</a></li>
+                <li><a href="https://youtu.be/fqDN00Fdgv4?si=MnAGK2PmUcqQSCv">Migration And Displacement</a></li>
+            </ul>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section">
+            <div class="title">Help &amp; Settings</div>
+            <ul>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #4b4848;
+            color: #fff;
+        }
+
+        .sidebar {
+            width: 300px;
+            height: 100vh;
+            background-color: #f3f3f3;
+            overflow-y: auto;
+            padding: 1rem;
+            box-shadow: 2px 0 5px rgba(105, 102, 102, 0.5);
+        }
+
+        .sidebar .section {
+            margin-bottom: 2rem;
+        }
+
+        .sidebar .section .title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            color: #3d3b3b;
+        }
+
+        .sidebar .section .title i {
+            margin-right: 0.5rem;
+        }
+
+        .sidebar .section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar .section ul li {
+            margin-bottom: 1rem;
+        }
+
+        .sidebar .section ul li a {
+            text-decoration: none;
+            color: #333;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            line-height: 1.5;
+            padding: 0.5rem;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .sidebar .section ul li a:hover {
+            background-color: rgb(118, 118, 118);
+            color: white;
+            border-radius: 5px;
+        }
+
+        .divider {
+            border-top: 1px solid #ccc;
+            margin: 1.5rem 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="section">
+            <div class="title">
+                <i class="fas fa-user-circle"></i>
+                Hello, Users
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="title">Books Reference</div>
+            <ul>
+                <li><a href="https://www.rcenetwork.org/portal/sites/default/files/Climate%20Change%20Activity%20Book.pdf">Climate Change</a></li>
+                <li><a href="https://www.nobelprize.org/uploads/2019/10/advanced-economicsciencesprize2019.pdf">Global Poverty</a></li>
+                <li><a href="https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2019/Apr/IRENA_Global_Energy_Transformation_2019.pdf">Global Energy Transition</a></li>
+                <li><a href="https://ncert.nic.in/textbook/pdf/lesy105.pdf">Inequality</a></li>
+                <li><a href="https://assets.wwf.org.uk/downloads/wwf_oxfam_scarcityfairsharesdev2011.pdf">Resource Scarcity</a></li>
+                <li><a href="https://www.nsf.gov/nsb/publications/1989/nsb0989.pdf">Biodiversity Loss</a></li>
+                <li><a href="https://www.ipinst.org/wp-content/uploads/2017/10/Global-Pandemics-and-Global-Public-Health1.pdf">Global Health Pandemics</a></li>
+                <li><a href="https://archerpoint.com/wp-content/uploads/2022/09/ArcherPoint-Cybersecurity-Threats-Countermeasures-eBook.pdf">CyberSecurity Threats</a></li>
+                <li><a href="https://www.demogr.mpg.de/books/drm/008/2.pdf">Aging Population</a></li>
+                <li><a href="https://joint-research-centre.ec.europa.eu/document/download/54c7d5b1-f986-4ea7-bc72-3d130781099a_en?filename=jrc126870.pdf">Automation Jobless</a></li>
+                <li><a href="https://ncert.nic.in/textbook/pdf/iess204.pdf">Food Security</a></li>
+                <li><a href="https://iris.who.int/bitstream/handle/10665/341637/9789240025721-eng.pdf">Mental Health Crisis</a></li>
+                <li><a href="https://www.nasa.gov/wp-content/uploads/2015/03/life_into_space_vol1.pdf?emrc=649dbe">Space Exploration And Militarization</a></li>
+                <li><a href="https://psi318.cankaya.edu.tr/uploads/files/GEOPOLITICS%20READER.pdf">Geopolitical Tensions</a></li>
+                <li><a href="https://library.oapen.org/bitstream/id/13ae3c6f-af71-43f4-b52c-91c19dd0a060/978-3-031-17040-9.pdf">AI Ethics</a></li>
+                <li><a href="https://www.imf.org/external/pubs/ft/wp/2011/wp1112.pdf">Political Instability</a></li>
+                <li><a href="https://www.rcrc-resilience-southeastasia.org/wp-content/uploads/2021/09/IFRC-Asia-Pacific-Migration-and-Displacement-Needs-Assessment-Guidance_Final_August21.pdf">Migration And Displacement</a></li>
+            </ul>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section">
+            <div class="title">Help &amp; Settings</div>
+            <ul>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html

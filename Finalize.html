@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon-like Header</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+
+        header {
+            background-color: #232f3e;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        header .logo img {
+            height: 50px;
+        }
+
+        header .search-bar {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 0.5rem;
+            border-radius: 5px;
+            flex-grow: 1;
+            margin: 0 1rem;
+        }
+
+        header .search-bar input {
+            border: none;
+            padding: 0.5rem;
+            width: 100%;
+        }
+
+        header .search-bar button {
+            background-color: #febd69;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+        }
+
+        .btn-outline-primary {
+            color: white;
+            border-color: white;
+        }
+
+        .btn-outline-primary:hover {
+            color: #232f3e;
+            background-color: #febd69;
+            border-color: #febd69;
+        }
+
+        .navbar {
+            background-color: #455262;
+            display: flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            color: white;
+            overflow: hidden;
+        }
+
+        .nav-scroll {
+            display: flex;
+            align-items: center;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            white-space: nowrap;
+            padding: 0 2rem;
+        }
+
+        .nav-links {
+            display: inline-flex;
+            gap: 1rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .scroll-btn {
+            background-color: transparent;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 10;
+            margin: 0 0.5rem;
+        }
+
+        .scroll-btn:hover {
+            color: #febd69;
+        }
+
+        /* Additional styles for the welcome section */
+        .welcome-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%; /* Reduced padding */
+            position: relative;
+            bottom: 480px;
+        }
+
+        .welcome {
+            max-width: 50%; /* Limit text width */
+            color: white; /* Set text color */
+        }
+
+        .video-container {
+            display: flex;
+            justify-content: flex-end; /* Align video to the right */
+            max-width: 50%; /* Limit video width */
+        }
+
+        .homepage-photo {
+            height: 600px; /* Adjust height as needed */
+            width: 600px; /* Adjust width as needed */
+            margin-left: auto; /* Push image to the right */
+            display: block; /* Ensure it behaves as a block element */
+            margin-top: 20px; /* Added margin-top to give some space from the top */
+        }
+        .footer {
+            background-color: #282a36;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="logo4.png" alt="logo"></div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <button type="button" class="btn btn-outline-primary">Home</button>
+                <button type="button" class="btn btn-outline-primary" id="services">Services</button>
+                <button type="button" class="btn btn-outline-primary" id="features">Features</button>
+                <button type="button" class="btn btn-outline-primary" id="contactUs">Contact Us</button>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <div class="navbar">
+            <div class="menu-icon">
+                <i class="fas fa-bars" id="menu"></i>
+            </div>
+            <div class="nav-scroll" id="nav-scroll">
+                <div class="nav-links">
+                    <a id="g1">Climate Change</a>
+                    <a id="g2">Resource Scarcity</a>
+                    <a id="g3">Biodiversity Loss</a>
+                    <a id="g4">Global Health Pandemics</a>
+                    <a id="g5">Cybersecurity Threats</a>
+                    <a id="g6">Artificial Intelligence Ethics</a>
+                    <a id="g7">Social Inequality</a>
+                    <a id="g8">Political Instability</a>
+                    <a id="g9">Migration and Displacement</a>
+                    <a id="g10">Aging Population</a>
+                    <a id="g11">Automation and Job Loss</a>
+                    <a id="g12">Global Energy Transition</a>
+                    <a id="g13">Food Security</a>
+                    <a id="g14">Mental Health Crisis</a>
+                    <a id="g15">Global Poverty</a>
+                    <a id="g16">Geopolitical Tensions</a>
+                    <a id="g17">Space Exploration and Militarization</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <img src="Homepage photo.png" alt="Homepage Image" class="homepage-photo">
+
+    <div class="welcome-section">
+        <div class="welcome">
+            <h1 style="font-size: 80px;">Welcome To SDGs Classroom!</h1>
+            <div class="buttons">
+                <button type="button" class="btn btn-outline-primary" id="gameStart">Start the Game</button>
+                <button type="button" class="btn btn-outline-primary" id="graph">Graphical representations</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <div class="footer">
+        <div class="footer-content">
+            <p>&copy; SDGs in the classroom. All rights reserved.</p>
+            <p>Empower Today, Sustain Tomorrow!</p>
+            <div class="footer-links">
+                <a href="contactUs.html" style="color: white; text-decoration: underline; margin-right: 15px;">Contact Us</a>
+                <a href="AboutUs.html" style="color: white; text-decoration: underline; margin-right: 15px;">About Us</a>
+                <a href="TermsAndConditions.html" style="color: white; text-decoration: underline;">Terms and Conditions</a>
+            </div>
+        </div>
+        <div class="social-media">
+            <h4>Follow Us:</h4>
+            <a href="https://facebook.com" style="color: white; margin-right: 10px;">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://twitter.com" style="color: white; margin-right: 10px;">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://instagram.com" style="color: white; margin-right: 10px;">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://linkedin.com" style="color: white;">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const services = document.getElementById("services");
+        services.addEventListener("click", () => {
+            location.href = "services.html";
+        });
+
+        const contactUs = document.getElementById("contactUs"); // Corrected ID
+        contactUs.addEventListener("click", () => {
+            location.href = "contactus.html"; // Ensure this matches the href in the footer
+        });
+
+        const features = document.getElementById("features");
+        features.addEventListener("click", () => {
+            location.href = "features.html";
+        });
+
+        const g1 = document.getElementById("g1");
+        g1.addEventListener("click", () => {
+            location.href = "Courses/climate-change.html";
+        });
+
+        const g2 = document.getElementById("g2");
+        g2.addEventListener("click", () => {
+            location.href = "Courses/resource-scarcity.html";
+        });
+
+        const g3 = document.getElementById("g3");
+        g3.addEventListener("click", () => {
+            location.href = "Courses/biodiversity-loss.html";
+        });
+
+        const g4 = document.getElementById("g4");
+        g4.addEventListener("click", () => {
+            location.href = "Courses/global-health-pandemics.html";
+        });
+
+        const g5 = document.getElementById("g5");
+        g5.addEventListener("click", () => {
+            location.href = "Courses/cybersecurity-threats.html";
+        });
+
+        const g6 = document.getElementById("g6");
+        g6.addEventListener("click", () => {
+            location.href = "Courses/ai-ethics.html";
+        });
+
+        const g7 = document.getElementById("g7");
+        g7.addEventListener("click", () => {
+            location.href = "Courses/social-inequality.html";
+        });
+
+        const g8 = document.getElementById("g8");
+        g8.addEventListener("click", () => {
+            location.href = "Courses/political-instability.html";
+        });
+
+        const g9 = document.getElementById("g9");
+        g9.addEventListener("click", () => {
+            location.href = "Courses/migration-displacement.html";
+        });
+
+        const g10 = document.getElementById("g10");
+        g10.addEventListener("click", () => {
+            location.href = "Courses/aging-population.html";
+        });
+
+        const g11 = document.getElementById("g11");
+        g11.addEventListener("click", () => {
+            location.href = "Courses/automation-job-loss.html";
+        });
+
+        const g12 = document.getElementById("g12");
+        g12.addEventListener("click", () => {
+            location.href = "Courses/global-energy-transition.html";
+        });
+
+        const g13 = document.getElementById("g13");
+        g13.addEventListener("click", () => {
+            location.href = "Courses/food-security.html";
+        });
+
+        const g14 = document.getElementById("g14");
+        g14.addEventListener("click", () => {
+            location.href = "Courses/mental-health-crisis.html";
+        });
+
+        const g15 = document.getElementById("g15");
+        g15.addEventListener("click", () => {
+            location.href = "Courses/global-poverty.html";
+        });
+
+        const g16 = document.getElementById("g16");
+        g16.addEventListener("click", () => {
+            location.href = "Courses/geopolitical-tensions.html";
+        });
+
+        const g17 = document.getElementById("g17");
+        g17.addEventListener("click", () => {
+            location.href = "Courses/space-exploration.html";
+        });
+
+        const menu = document.getElementById("menu");
+        menu.addEventListener("click", () => {
+            location.href = "AsideHeading.html";
+        });
+
+        const graph = document.getElementById("graph");
+        graph.addEventListener("click", () => {
+            location.href = "Cards2.html";
+        });
+
+        const gameStart = document.getElementById("gameStart");
+        gameStart.addEventListener("click", () => {
+            location.href = "game1.html";
+        });
+
+        document.querySelector('.search-bar button').addEventListener('click', function() {
+            alert('Search functionality not implemented');
+        });
+
+        function updateCartCount(count) {
+            // Assuming there's an element to show the cart count
+            // Update this selector based on your actual markup
+            document.querySelector('.cart span:last-child').textContent = count;
+        }
+
+        updateCartCount(3);
+    </script>
+</body>
+</html>

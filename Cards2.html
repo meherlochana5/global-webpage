@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Grid</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* 4 columns */
+            gap: 20px;
+            width: 100%;
+        }
+        .grid-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .grid-item h2 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .grid-item img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .grid-item a {
+            color: #007bff;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .grid-item a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 1200px) {
+            .grid-container {
+                grid-template-columns: repeat(3, 1fr); /* 3 columns for medium screens */
+            }
+        }
+        @media (max-width: 900px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr); /* 2 columns for small screens */
+            }
+        }
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-columns: 1fr; /* 1 column for extra small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    
+    
+<div class="grid-container">
+    <div class="grid-item" onclick="redirectToDetail('Graphs/climate-change.html')" id="g1">
+        <img src="https://tse2.mm.bing.net/th?id=OIP.GI6M1R-ie9K44hjFoM8i9wHaEK&pid=Api&P=0&h=180" alt="Climate Change">
+        <h3>Climate Change</h3>
+    </div>
+
+    <!-- Block 2: Global Poverty -->
+    <div class="grid-item" onclick="redirectToDetail('global-poverty.html')" id="g2">
+        <img src="https://tse4.mm.bing.net/th?id=OIP.8OuJ20G2_OLYan2Q5ONS6wHaDt&pid=Api&P=0&h=180" alt="Global Poverty">
+        <h3>Global Poverty</h3>
+    </div>
+
+    <!-- Block 3: Pollution -->
+    <div class="grid-item" onclick="redirectToDetail('global-energy-transition.html')" id="g3">
+        <img src="https://media.istockphoto.com/id/1427332575/photo/young-smart-engineer-design-green-energy-project-engineer-design-wind-turbine-and-solar.jpg?s=612x612&w=0&k=20&c=nCFlxb8j75hdheiGRjaxAHbtavtQhX32sqHGpwBrsjM=" alt="global-energy-transition">
+        <h3>Global Energy Transition</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('inequality.html')" id="g4">
+        <img src="https://tse2.mm.bing.net/th?id=OIP.Sk9F7AXvC_bgYDpI3n1xWgHaEK&pid=Api&P=0&h=180" alt="inequality">
+        <h3>Inequality</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('resource-scarcity.html')" id="g5">
+        <img src="https://tse1.mm.bing.net/th?id=OIP.aTs4KLVQf6xbNNSN6M-xOQHaEK&pid=Api&P=0&h=180" alt="resource-scarcity">
+        <h3>Resource-scarcity</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('biodiversity-loss.html')" id="g6">
+        <img src="https://tse4.mm.bing.net/th?id=OIP.oOqUlyjB8tfNqLMLJkSHHgHaEK&pid=Api&P=0&h=180" alt="biodiversity-loss">
+        <h3>Biodiversity-Loss</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('global-health-pandemics.html')" id="g7">
+        <img src="https://tse4.mm.bing.net/th?id=OIP.liQW9wNNn7vLoh0I7ouoywHaE7&pid=Api&P=0&h=180" alt="global-health-pandemics">
+        <h3>Global-Health-Pandemics</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('cybersecurity-threats.html')" id="g8">
+        <img src="https://tse4.mm.bing.net/th?id=OIP.hs7G86ACs0VElO_jnMjlOAHaEK&pid=Api&P=0&h=180" alt="cybersecurity-threats">
+        <h3>Cybersecurity-Threats</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('aging-population.html')" id="g9">
+        <img src="https://tse2.mm.bing.net/th?id=OIP.UtfdrijOv4l_2W3H7mTlcwHaEK&pid=Api&P=0&h=180" alt="aging-population">
+        <h3>Aging-Population</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('automation-job-loss.html')" id="g10">
+        <img src="https://tse2.mm.bing.net/th?id=OIP.LOtPhWZUiZAfFLAPBZwxwwHaEH&pid=Api&P=0&h=180" alt="automation-job-loss">
+        <h3>Automation-job-loss</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('food-security.html')" id="g11">
+        <img src="https://tse1.mm.bing.net/th?id=OIP.DNNZ3uUKBZKvdWWHBZIQXQAAAA&pid=Api&P=0&h=180" alt="food-security">
+        <h3>Food-Security</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('mental-health-crisis.html')" id="g12">
+        <img src="https://tse1.mm.bing.net/th?id=OIP.pJ281iVoRb7ikw0ueJgzXwHaEK&pid=Api&P=0&h=180" alt="mental-health-crisis">
+        <h3>Mental-Health-Crisis</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('space-exploration.html')" id="g13">
+        <img src="https://tse1.mm.bing.net/th?id=OIP.PD-7iPkQ2cgExjpAQeY74wHaEv&pid=Api&P=0&h=180" alt="space-exploration">
+        <h3>Space-exploration and Militarization</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('geopolitical-tensions.html')" id="g14">
+        <img src="https://tse4.mm.bing.net/th?id=OIP.4b3J8Z111QQjJBI1xAt4VwHaEK&pid=Api&P=0&h=180" alt="geopolitical-tensions">
+        <h3>Geopolitical-Tensions</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('ai-ethics.html')" id="g15">
+        <img src="https://tse1.mm.bing.net/th?id=OIP.YVU73NcWsJduy9U4uL3DrwHaFW&pid=Api&P=0&h=180" alt="ai-ethics">
+        <h3>AI-Ethics</h3>
+    </div>
+
+    <div class="grid-item" onclick="redirectToDetail('political-instability.html')" id="g16">
+        <img src="https://tse2.mm.bing.net/th?id=OIP.ly4SRBZMWpbj4pNxE-dsAgHaD5&pid=Api&P=0&h=180" alt="political-instability">
+        <h3>Political-Instability</h3>
+    </div>
+
+    
+
+
+    <div class="grid-item" onclick="redirectToDetail('migration-displacement.html')" id="g17">
+        <img src="https://tse3.mm.bing.net/th?id=OIP.kZXrejxlyJDxi8TQ69ICdgHaEK&pid=Api&P=0&h=180" alt="Migration and Displacement">
+        <h3>Migration and Displacement</h3>
+    </div>
+</div>
+<script>
+    const g1 = document.getElementById("g1");
+        g1.addEventListener("click" , () => {
+            location.href = "Graphs/climate-change.html";
+        })
+
+        const g2 = document.getElementById("g2");
+        g2.addEventListener("click" , () => {
+            location.href = "Graphs/global-poverty.html";
+        })
+
+        const g3 = document.getElementById("g3");
+        g3.addEventListener("click" , () => {
+            location.href = "Graphs/global-energy-transition.html";
+        })
+
+        const g4 = document.getElementById("g4");
+        g4.addEventListener("click" , () => {
+            location.href = "Graphs/inequality.html";
+        })
+
+        const g5 = document.getElementById("g5");
+        g5.addEventListener("click" , () => {
+            location.href = "Graphs/resource-scarcity.html";
+        })
+
+        const g6 = document.getElementById("g6");
+        g6.addEventListener("click" , () => {
+            location.href = "Graphs/biodiversity-loss.html";
+        })
+
+        const g7 = document.getElementById("g7");
+        g7.addEventListener("click" , () => {
+            location.href = "Graphs/global-health-pandemics.html";
+        })
+
+        const g8 = document.getElementById("g8");
+        g8.addEventListener("click" , () => {
+            location.href = "Graphs/cybersecurity-threats.html";
+        })
+
+        const g9 = document.getElementById("g9");
+        g9.addEventListener("click" , () => {
+            location.href = "Graphs/aging-population.html";
+        })
+
+        const g10 = document.getElementById("g10");
+        g10.addEventListener("click" , () => {
+            location.href = "Graphs/automation-job-loss.html";
+        })
+
+        const g11 = document.getElementById("g11");
+        g11.addEventListener("click" , () => {
+            location.href = "Graphs/food-security.html";
+        })
+
+        const g12 = document.getElementById("g12");
+        g12.addEventListener("click" , () => {
+            location.href = "Graphs/mental-health-crisis.html";
+        })
+
+        const g13 = document.getElementById("g13");
+        g13.addEventListener("click" , () => {
+            location.href = "Graphs/space-exploration.html";
+        })
+
+        const g14 = document.getElementById("g14");
+        g14.addEventListener("click" , () => {
+            location.href = "Graphs/geopolitical-tensions.html";
+        })
+
+        const g15 = document.getElementById("g15");
+        g15.addEventListener("click" , () => {
+            location.href = "Graphs/ai-ethics.html";
+        })
+
+        const g16 = document.getElementById("g16");
+        g16.addEventListener("click" , () => {
+            location.href = "Graphs/political-instability.html";
+        })
+
+        const g17 = document.getElementById("g17");
+        g17.addEventListener("click" , () => {
+            location.href = "migration-displacement.html";
+        })
+</script>
+</body>
+</html>
